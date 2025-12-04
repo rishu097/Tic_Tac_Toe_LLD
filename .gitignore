@@ -1,0 +1,65 @@
+# ----------------------------------------
+# IntelliJ IDEA
+# ----------------------------------------
+.idea/
+*.iml
+out/
+*.ipr
+*.iws
+
+# IntelliJ-specific workspace & caches
+.idea_modules/
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/libraries
+.idea/**/gradle.xml
+.idea/**/modules.xml
+.idea/**/vcs.xml
+.idea/**/jsLibraryMappings.xml
+
+# ----------------------------------------
+# Java / Maven / Gradle
+# ----------------------------------------
+target/
+build/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ----------------------------------------
+# OS-specific files
+# ----------------------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------------------
+# Logs and temp files
+# ----------------------------------------
+*.log
+*.tmp
+
+# ----------------------------------------
+# Environment & Config
+# ----------------------------------------
+*.env
+*.local.properties
+
+# ----------------------------------------
+# IntelliJ HTTP Client Requests
+# ----------------------------------------
+.idea/httpRequests/
+
+# ----------------------------------------
+# Eclipse (in case of imports)q
+# ----------------------------------------
+.classpath
+.project
+.settings/
